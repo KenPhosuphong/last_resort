@@ -57,6 +57,12 @@ group :development, :test do
   gem "dotenv-rails"
 	gem "simplecov"
 	gem "webdrivers", require: false
+
+
+  gem "cucumber-rails", require: false
+  gem "database_cleaner-active_record"
+  gem "factory_bot_rails"
+  gem "rails-controller-testing"
   
 end
 
